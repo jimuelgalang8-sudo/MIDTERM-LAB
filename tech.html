@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Connect - University Events</title>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    >
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f9fa;
+        }
+
+        .hero {
+            background: linear-gradient(
+                rgba(13, 110, 253, 0.8),
+                rgba(13, 110, 253, 0.8)
+            ),
+            url("https://images.unsplash.com/photo-1564981797816-1043664bf78d?auto=format&fit=crop&w=1600&q=80");
+
+            background-size: cover;
+            background-position: center;
+            color: white;
+            min-height: 500px;
+
+            display: flex;
+            align-items: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: bold;
+        }
+
+        .section-title {
+            font-weight: bold;
+            color: #0d6efd;
+            margin-bottom: 30px;
+        }
+
+        .event-card {
+            transition: 0.3s;
+        }
+
+        .event-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .event-icon {
+            font-size: 40px;
+            color: #0d6efd;
+        }
+
+        .about-section {
+            background-color: white;
+        }
+
+        footer {
+            background-color: #212529;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="#">
+            <i class="bi bi-mortarboard-fill"></i>
+            Cloud Connect!
+        </a>
+
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarMenu"
+        >
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#events">Events</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#faq">FAQ</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+
+            </ul>
+
+        </div>
+    </div>
+</nav>
+
+
+<section id="home" class="hero">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-7">
+
+                <span class="badge bg-warning text-dark mb-3">
+                    UNIVERSITY EVENTS 2026
+                </span>
+
+                <h1>
+                    Discover What's Happening on Campus
+                </h1>
+
+                <p class="lead mt-3">
+                    Join exciting events, meet new people, learn new skills,
+                    and make unforgettable university memories.
+                </p>
+
+                <a href="#events" class="btn btn-light btn-lg me-2">
+                    View Events
+                </a>
+
+                <button
+                    class="btn btn-outline-light btn-lg"
+                    data-bs-toggle="modal"
+                    data-bs-target="#registerModal"
+                >
+                    Register Now
+                </button>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+
+<div class="container mt-4">
+
+    <div class="alert alert-info alert-dismissible fade show" role="alert">
+
+        <i class="bi bi-info-circle-fill"></i>
+
+        <strong>Announcement!</strong>
+        Early registration is now open for the University Tech Fair.
+        <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="alert"
+        ></button>
+    </div>
+</div>
+
+
+<section id="events" class="py-5">
+    <div class="container">
+        <h2 class="text-center section-title">
+            Upcoming Events
+        </h2>
+        <p class="text-center text-muted mb-5">
+            Check out some of our most exciting upcoming activities.
+        </p>
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+                <div class="card event-card h-100">
+                    <div class="card-body text-center">
+                        <div class="event-icon mb-3">
+                            <i class="bi bi-laptop"></i>
+                        </div>
+                        <span class="badge bg-primary mb-2">
+                            Technology
+                        </span>
+                        <h4 class="card-title">
+                            University Tech Fair
+                        </h4>
+                        <p class="card-text text-muted">
+                            Explore new technologies, student projects,
+                            artificial intelligence, and robotics.
+                        </p>
+
+                        <p>
+                            <i class="bi bi-calendar"></i>
+                            September 10, 2026
+                        </p>
+
+                        <button
+                            class="btn btn-primary"
+                            data-bs-toggle="modal"
+                            data-bs-target="#registerModal"
+                        >
+                            Register
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="card event-card h-100">
+
+                    <div class="card-body text-center">
+
+                        <div class="event-icon mb-3">
+                            <i class="bi bi-music-note-beamed"></i>
+                        </div>
+
+                        <span class="badge bg-success mb-2">
+                            Entertainment
+                        </span>
+
+                        <h4 class="card-title">
+                            Campus Music Night
+                        </h4>
+
+                        <p class="card-text text-muted">
+                            Enjoy performances from talented students
+                            and university music groups.
+                        </p>
+
+                        <p>
+                            <i class="bi bi-calendar"></i>
+                            September 18, 2026
+                        </p>
+
+                        <button
+                            class="btn btn-success"
+                            data-bs-toggle="modal"
+                            data-bs-target="#registerModal"
+                        >
+                            Register
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="card event-card h-100">
+
+                    <div class="card-body text-center">
+
+                        <div class="event-icon mb-3">
+                            <i class="bi bi-trophy"></i>
+                        </div>
+
+                        <span class="badge bg-danger mb-2">
+                            Sports
+                        </span>
+
+                        <h4 class="card-title">
+                            University Sports Day
+                        </h4>
+
+                        <p class="card-text text-muted">
+                            Compete with fellow students in basketball,
+                            volleyball, football, and other activities.
+                        </p>
+
+                        <p>
+                            <i class="bi bi-calendar"></i>
+                            October 2, 2026
+                        </p>
+
+                        <button
+                            class="btn btn-danger"
+                            data-bs-toggle="modal"
+                            data-bs-target="#registerModal"
+                        >
+                            Register
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="py-5 bg-white">
+
+    <div class="container">
+
+        <h2 class="text-center section-title">
+            Campus Highlights
+        </h2>
+
+        <div
+            id="campusCarousel"
+            class="carousel slide"
+            data-bs-ride="carousel"
+        >
+
+            <div class="carousel-indicators">
+
+                <button
+                    type="button"
+                    data-bs-target="#campusCarousel"
+                    data-bs-slide-to="0"
+                    class="active"
+                ></button>
+
+                <button
+                    type="button"
+                    data-bs-target="#campusCarousel"
+                    data-bs-slide-to="1"
+                ></button>
+
+                <button
+                    type="button"
+                    data-bs-target="#campusCarousel"
+                    data-bs-slide-to="2"
+                ></button>
+
+            </div>
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80"
+                        class="d-block w-100"
+                        style="height:400px; object-fit:cover;"
+                        alt="Students"
+                    >
+
+                    <div class="carousel-caption d-none d-md-block">
+
+                        <h3>Meet New People</h3>
+
+                        <p>
+                            Make new friends and become part of
+                            the university community.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="carousel-item">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
+                        class="d-block w-100"
+                        style="height:400px; object-fit:cover;"
+                        alt="Technology"
+                    >
+
+                    <div class="carousel-caption d-none d-md-block">
+
+                        <h3>Learn New Skills</h3>
+
+                        <p>
+                            Attend workshops and educational events.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="carousel-item">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1200&q=80"
+                        class="d-block w-100"
+                        style="height:400px; object-fit:cover;"
+                        alt="Sports"
+                    >
+
+                    <div class="carousel-caption d-none d-md-block">
+
+                        <h3>Have Fun</h3>
+
+                        <p>
+                            Enjoy sports, music, and entertainment.
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <button
+                class="carousel-control-prev"
+                type="button"
+                data-bs-target="#campusCarousel"
+                data-bs-slide="prev"
+            >
+
+                <span class="carousel-control-prev-icon"></span>
+
+            </button>
+
+
+            <button
+                class="carousel-control-next"
+                type="button"
+                data-bs-target="#campusCarousel"
+                data-bs-slide="next"
+            >
+
+                <span class="carousel-control-next-icon"></span>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="about" class="about-section py-5">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+
+                <h2 class="section-title">
+                    About Campus Connect
+                </h2>
+
+                <p>
+                    Campus Connect is a student-focused platform designed
+                    to help university students discover events and
+                    activities happening around campus.
+                </p>
+
+                <p>
+                    Our goal is to make university life more enjoyable,
+                    social, and educational.
+                </p>
+
+                <button class="btn btn-primary">
+                    Learn More
+                </button>
+
+            </div>
+
+
+            <div class="col-lg-6 mt-4 mt-lg-0">
+
+                <h5>Student Participation</h5>
+
+                <div class="progress mb-3">
+
+                    <div
+                        class="progress-bar bg-primary"
+                        style="width: 85%;"
+                    >
+                        85%
+                    </div>
+                </div>
+
+
+                <h5>Event Satisfaction</h5>
+
+                <div class="progress mb-3">
+
+                    <div
+                        class="progress-bar bg-success"
+                        style="width: 92%;"
+                    >
+                        92%
+                    </div>
+
+                </div>
+
+
+                <h5>Community Engagement</h5>
+
+                <div class="progress">
+
+                    <div
+                        class="progress-bar bg-warning text-dark"
+                        style="width: 78%;"
+                    >
+                        78%
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<section id="faq" class="py-5">
+
+    <div class="container">
+
+        <h2 class="text-center section-title">
+            Frequently Asked Questions
+        </h2>
+
+        <div class="accordion" id="faqAccordion">
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button
+                        class="accordion-button"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#questionOne"
+                    >
+                        Are the events free?
+                    </button>
+
+                </h2>
+
+                <div
+                    id="questionOne"
+                    class="accordion-collapse collapse show"
+                    data-bs-parent="#faqAccordion"
+                >
+
+                    <div class="accordion-body">
+                        Most university events are free for students.
+                        Some special events may have a small registration fee.
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#questionTwo"
+                    >
+                        Who can join the events?
+                    </button>
+                </h2>
+
+                <div
+                    id="questionTwo"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#faqAccordion"
+                >
+
+                    <div class="accordion-body">
+                        University students, staff, and invited guests
+                        can participate depending on the event.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#questionThree"
+                    >
+                        How do I register?
+                    </button>
+
+                </h2>
+
+                <div
+                    id="questionThree"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#faqAccordion"
+                >
+                    <div class="accordion-body">
+                        Click the Register button and complete the
+                        registration form.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<section id="contact" class="py-5 bg-white">
+
+    <div class="container">
+
+        <h2 class="text-center section-title">
+            Contact Us
+        </h2>
+
+        <div class="row justify-content-center">
+
+            <div class="col-lg-8">
+
+                <form>
+
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            class="form-control"
+                            placeholder="Enter your name"
+                        >
+
+                    </div>
+
+
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            class="form-control"
+                            placeholder="example@email.com"
+                        >
+
+                    </div>
+
+
+                    <!-- Event -->
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Select Event
+                        </label>
+
+                        <select class="form-select">
+
+                            <option selected>
+                                Choose an event
+                            </option>
+
+                            <option>
+                                University Tech Fair
+                            </option>
+
+                            <option>
+                                Campus Music Night
+                            </option>
+
+                            <option>
+                                University Sports Day
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Message
+                        </label>
+
+                        <textarea
+                            class="form-control"
+                            rows="4"
+                            placeholder="Write your message..."
+                        ></textarea>
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="btn btn-primary"
+                    >
+                        <i class="bi bi-send"></i>
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+</section>
+<div
+    class="modal fade"
+    id="registerModal"
+    tabindex="-1"
+>
+
+    <div class="modal-dialog">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h5 class="modal-title">
+                    Event Registration
+                </h5>
+
+                <button
+                    type="button"
+                    class="btn-close"
+                    data-bs-dismiss="modal"
+                ></button>
+
+            </div>
+
+
+            <div class="modal-body">
+
+                <p>
+                    Enter your details to register for an event.
+                </p>
+
+                <input
+                    type="text"
+                    class="form-control mb-3"
+                    placeholder="Your Name"
+                >
+
+                <input
+                    type="email"
+                    class="form-control mb-3"
+                    placeholder="Your Email"
+                >
+
+                <select class="form-select">
+
+                    <option selected>
+                        Select Event
+                    </option>
+
+                    <option>
+                        University Tech Fair
+                    </option>
+
+                    <option>
+                        Campus Music Night
+                    </option>
+
+                    <option>
+                        University Sports Day
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="modal-footer">
+
+                <button
+                    type="button"
+                    class="btn btn-secondary"
+                    data-bs-dismiss="modal"
+                >
+                    Close
+                </button>
+
+                <button
+                    type="button"
+                    class="btn btn-primary"
+                    data-bs-dismiss="modal"
+                >
+                    Submit Registration
+                </button>
+
+            </div>
+        </div>
+    </div>
+
+</div>
+<footer class="py-4">
+
+    <div class="container">
+
+        <div class="row">
+
+            <div class="col-md-6">
+
+                <h5>
+                    <i class="bi bi-mortarboard-fill"></i>
+                    Campus Connect With Us!!
+                </h5>
+
+                <p class="text-light">
+                    Connecting students with exciting university events.
+                </p>
+            </div>
+
+
+        
+        </div>
+
+        <hr>
+
+        <p class="text-center mb-0">
+            © 2026 Campus Org Pineapple. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+</script>
+
+</body>
+</html>
